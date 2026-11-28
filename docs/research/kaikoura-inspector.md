@@ -59,3 +59,41 @@ and also leaves the three field checks unsupported under that rule.
 The satellite basemap is EOxCloudless by EOX IT Services GmbH, containing
 modified Copernicus Sentinel data 2016 and 2017. It provides geographic context.
 The original field photographs are linked from the final section of the report.
+
+## Multi-sensor evidence
+
+The optical, VV image tracking, and brightness comparisons cover two 4.4 km
+pilot reaches around Hundalee and Papatea. Each has 45 sample positions at
+100 m spacing and compares endpoints 500 m apart. Coherence, phase, shaking
+and mapped rupture are assessed over the full route. The terrain panels
+summarize Copernicus GLO-30 slopes in the two pilot reaches.
+
+The historical bands are per-position Tukey fences (1.5 times the interquartile
+range) where at least eight controls are usable. Adjacent positions overlap,
+and some controls share acquisitions. For optical tracking the available
+control counts support only an observed range at some positions.
+
+The radar tracker uses terrain-corrected Track 52 VV imagery and estimates
+shifts in map coordinates. Native Sentinel-1 range and azimuth offset
+processing remains outstanding. The event reference acquisition has VV only,
+so the event has no comparable VH brightness result.
+
+Run the following from the Cassini `ml` directory. The archived RailWatch
+workspace supplies the downloaded imagery crops and coherence GeoTIFFs for
+the measurement step. The crop preparation scripts are under
+`data/work/kaikoura-inspector` in that workspace.
+
+```sh
+PYTHONPATH=src .venv/bin/python inspector/kaikoura_evidence.py \
+  --root /home/krk/projects/RailWatch \
+  --context /home/krk/projects/RailWatch/data/work/kaikoura-inspector \
+  --out output/kaikoura-inspector
+
+.venv/bin/python inspector/kaikoura_inspector.py \
+  --root . --context data/work/kaikoura-inspector \
+  --out output/kaikoura-inspector
+```
+
+The measurement step writes `evidence_by_pair.csv`, `evidence_summary.csv`,
+`evidence_pairs.json` and `terrain_shaking.csv`. The HTML generator reads the
+saved figures and metrics from that output directory.

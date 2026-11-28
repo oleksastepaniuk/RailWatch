@@ -279,6 +279,12 @@ Yellow, orange and terracotta show estimated MMI VI, VII and VIII or higher. Blu
 </section></main><footer class="shell">RailWatch retrospective inspection example · Historical rail geometry © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Follow the railway operator’s procedures for operational clearance.</footer></body></html>"""
     if not has_imagery:
         page=page.replace("Pale yellow lines on the satellite view show mapped ground rupture.","Red traces mark mapped ground rupture.")
+    if (output/"evidence_figures.json").is_file():
+        from kaikoura_evidence_report import evidence_section
+
+        supplement, comparison = evidence_section(output)
+        page = page.replace('<section id="field">', supplement + '<section id="field">')
+        page = page.replace(f'<p><a href="{PHOTOS}">', comparison + f'<p><a href="{PHOTOS}">')
     (output/"index.html").write_text(page,encoding="utf-8")
     print(pd.DataFrame(records).to_string(index=False))
     print(fields)
