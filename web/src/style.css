@@ -1334,3 +1334,5 @@ nav a:hover { color: var(--signal-ink); }
 
 #examples .section-head { margin-bottom: 8px; }
 #examples .picker { margin-bottom: 12px; }
+
+.hero-stats + .glossary { margin-top: clamp(20px, 2.5vw, 32px); margin-bottom: 0; }
