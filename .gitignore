@@ -28,3 +28,6 @@ node_modules/
 Thumbs.db
 .vscode/
 .idea/
+# Local satellite map caches used to regenerate reports
+/web/public/*/unified-basemap.jpg
+/web/public/*/unified-basemap.json
