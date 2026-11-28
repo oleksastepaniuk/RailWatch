@@ -1,0 +1,45 @@
+{
+  "length_km": 18.597040029624594,
+  "early_either_km": 3.9,
+  "early_both_km": 1.02,
+  "radar_dlr_agreement_km": 0.14,
+  "dlr_near_track_km": 0.22,
+  "aerial_affected_km": 6.638414857372578,
+  "aerial_affected_buffer_km": 8.822302420546366,
+  "review": [
+    {
+      "from_km": 8.5,
+      "to_km": 9.0,
+      "supported_m": 80,
+      "both_tracks_m": 200,
+      "mid_x": 363134.22876797145,
+      "mid_y": 5599370.523626477,
+      "lon": 7.0688637526552895,
+      "lat": 50.53025590081722,
+      "aerial_affected_m": 495.1195024006179
+    }
+  ],
+  "field_references": [
+    {
+      "name": "Altenahr station",
+      "offset_km": 0.007856323168164639,
+      "point_to_route_m": 16.143272326494046,
+      "to_aerial_affected_m": 0.0,
+      "early_flag_distance_m": 594.5536467358869
+    },
+    {
+      "name": "Mayscho\u00df bridge",
+      "offset_km": 3.9470553465078133,
+      "point_to_route_m": 23.956042749183723,
+      "to_aerial_affected_m": 0.0,
+      "early_flag_distance_m": 24.24099012662691
+    },
+    {
+      "name": "Heimersheim photograph vicinity",
+      "offset_km": 18.597040029624594,
+      "point_to_route_m": 1056.2575955715056,
+      "to_aerial_affected_m": 2314.292152376205,
+      "early_flag_distance_m": 1305.9153990594748
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+route,reach_start_m,sample_cells,lon,lat,calibrated_cells,evidence_families,family_count,max_flagged_cells,outcome,reach_end_m,contrast,family,flagged_cells,measured_cells,neighbor_flagged_cells,neighbor_measured_cells,event_pair,water_lead,original_review_rule,fold_cutoff,previous_report_area
+1,500,5,22.410792,39.621599,5,surface_change,1,3,localized_imagery_review,1000.0,0.4,surface_change,3.0,5.0,3.0,15.0,20210225/20210303,False,True,0.35,True
+1,0,5,22.407065,39.618137,5,surface_change,1,3,below_localized_cutoff,500.0,0.3,surface_change,3.0,5.0,3.0,10.0,20210225/20210303,False,True,0.35,False
+2,0,5,22.407119,39.618105,5,surface_change,1,3,below_localized_cutoff,500.0,0.225,surface_change,3.0,5.0,3.0,8.0,20210225/20210303,False,True,0.35,False
+2,500,5,22.410847,39.621565,5,surface_change,1,3,below_localized_cutoff,1000.0,0.225,surface_change,3.0,5.0,3.0,8.0,20210225/20210303,False,True,0.35,False
+1,1000,5,22.414521,39.625058,5,,0,0,below_localized_cutoff,1500.0,0.0,ground_motion,0.0,5.0,0.0,18.0,20210225/20210303,False,False,0.35,False
+1,1500,5,22.418687,39.628111,5,,0,0,below_localized_cutoff,2000.0,0.0,ground_motion,0.0,5.0,0.0,13.0,20210225/20210303,False,False,0.35,False
+1,2000,3,22.422951,39.629515,3,,0,0,below_localized_cutoff,2255.0,0.0,ground_motion,0.0,3.0,0.0,10.0,20210225/20210303,False,False,0.35,False
+2,1000,3,22.41383,39.624334,3,,0,0,below_localized_cutoff,1255.0,0.0,surface_change,0.0,3.0,6.0,10.0,20210225/20210303,False,False,0.35,False
+3,0,5,22.416699,39.626827,5,,0,0,below_localized_cutoff,500.0,0.0,surface_change,0.0,5.0,0.0,6.0,20210225/20210303,False,False,0.35,False
+3,500,5,22.42165,39.629022,5,,0,0,below_localized_cutoff,1000.0,0.0,surface_change,0.0,5.0,0.0,6.0,20210225/20210303,False,False,0.35,False
+4,0,5,22.416667,39.62685,5,,0,0,below_localized_cutoff,500.0,0.0,surface_change,1.0,5.0,0.0,6.0,20210225/20210303,False,False,0.35,False
+4,500,5,22.421595,39.629082,5,,0,0,below_localized_cutoff,1000.0,0.0,surface_change,0.0,5.0,1.0,6.0,20210225/20210303,False,False,0.35,False
+3,1000,1,22.424941,39.629929,1,,0,0,insufficient_local_context,1050.0,,,,,,,,False,False,0.35,False
+4,1000,1,22.424871,39.630023,1,,0,0,insufficient_local_context,1050.0,,,,,,,,False,False,0.35,False

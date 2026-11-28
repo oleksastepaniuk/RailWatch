@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "review-reaches",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "route": "1", "reach_start_m": 6500, "reach_end_m": 7000.0, "localized": true, "water_lead": false }, "geometry": { "type": "LineString", "coordinates": [ [ 16.37988494920608, 45.471924256724726 ], [ 16.3799605, 45.4722576 ], [ 16.3800502, 45.4724879 ], [ 16.3801302, 45.4726932 ], [ 16.380309, 45.4730823 ], [ 16.3809717, 45.4745124 ], [ 16.3811669, 45.475039899999985 ], [ 16.3812031, 45.4751751 ], [ 16.3812296, 45.475308 ], [ 16.381253, 45.4755647 ], [ 16.3812346, 45.4758691 ], [ 16.3811929, 45.4761126 ], [ 16.381134204588783, 45.476281196225735 ] ] } },
+{ "type": "Feature", "properties": { "route": "1", "reach_start_m": 9000, "reach_end_m": 9500.0, "localized": true, "water_lead": false }, "geometry": { "type": "LineString", "coordinates": [ [ 16.375312501406729, 45.491802971058469 ], [ 16.3734326, 45.4921189 ], [ 16.3709495, 45.4925361 ], [ 16.3704631, 45.492611799999985 ], [ 16.3703577, 45.4926305 ], [ 16.3701295, 45.4926682 ], [ 16.3692217, 45.4928182 ], [ 16.369086938075604, 45.492840655510911 ] ] } },
+{ "type": "Feature", "properties": { "route": "1", "reach_start_m": 9500, "reach_end_m": 10000.0, "localized": true, "water_lead": false }, "geometry": { "type": "LineString", "coordinates": [ [ 16.369086938075604, 45.492840655510911 ], [ 16.362861023408112, 45.493877893518501 ] ] } },
+{ "type": "Feature", "properties": { "route": "1", "reach_start_m": 7500, "reach_end_m": 8000.0, "localized": true, "water_lead": false }, "geometry": { "type": "LineString", "coordinates": [ [ 16.378401519129646, 45.480304427416534 ], [ 16.3783898, 45.4803694 ], [ 16.3783844, 45.48071 ], [ 16.3784004, 45.4809582 ], [ 16.3784389, 45.4811873 ], [ 16.37930978830353, 45.484749681637929 ] ] } }
+]
+}

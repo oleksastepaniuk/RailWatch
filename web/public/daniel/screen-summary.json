@@ -1,0 +1,18 @@
+{
+  "early_valid_track_km": 66.54587011565411,
+  "early_flagged_track_km": 6.248789642605976,
+  "early_two_radar_dates_track_km": 0.21927631593606753,
+  "early_radar_and_copernicus_track_km": 1.9574981110579805,
+  "inventory": [
+    {
+      "name": "Domokos",
+      "distance_to_early_radar_flag_m": 762.7667933199541,
+      "distance_to_copernicus_polygon_m": 109.65643096695185
+    },
+    {
+      "name": "Doxaras",
+      "distance_to_early_radar_flag_m": 2219.867605690291,
+      "distance_to_copernicus_polygon_m": 584.0801837687586
+    }
+  ]
+}
