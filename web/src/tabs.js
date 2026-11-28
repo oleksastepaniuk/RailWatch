@@ -79,7 +79,8 @@ export function initSteppers(root = document) {
     const list = document.createElement('div');
     list.className = 'stepper-list';
     list.append(...buttons);
-    nav.append(list, prev, next);
+    nav.append(list);
+    if (!host.hasAttribute('data-stepper-no-arrows')) nav.append(prev, next);
     // The buttons go just before the first step, so anything above the steps stays in view.
     if (host.tagName === 'OL' || host.tagName === 'UL') host.before(nav);
     else {

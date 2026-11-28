@@ -1349,4 +1349,31 @@ nav a:hover { color: var(--signal-ink); }
 #examples .section-head { margin-bottom: 8px; }
 #examples .picker { margin-bottom: 12px; }
 
+@media (min-width: 981px) {
+  #examples > .shell { padding-top: 12px; }
+  #examples .section-head h2 { font-size: clamp(1.8rem, 2.6vw, 2.35rem); }
+  #examples .picker { margin-bottom: 8px; }
+  #examples .picker .chip { min-height: 34px; padding-block: 5px 7px; }
+  .examples-layout { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .example-panel { gap: 6px; padding-top: 8px; }
+  .example-photo img { max-height: 76px; }
+  .example-facts div { padding-block: 5px; }
+  .example-evidence { gap: 3px; }
+  .example-evidence .key { gap: 2px 8px; }
+  .examples-layout .map-key { padding-block: 6px; }
+  .example-panel .rule-control { gap: 2px; padding-top: 5px; }
+  .example-actions .button { padding-block: 5px; }
+}
+
+@media (min-width: 981px) and (max-height: 820px) {
+  #examples > .shell { padding-top: 8px; }
+  #examples .section-head { margin-bottom: 4px; }
+  #examples .section-head h2 { margin-block: 0 4px; }
+  #examples .picker .chip { min-height: 30px; padding-block: 3px 5px; }
+  .example-photo img { max-height: 54px; }
+  .example-head .eyebrow, .example-story { line-height: 1.35; }
+  .example-panel { gap: 4px; }
+  .example-actions .button { min-height: 34px; }
+}
+
 .hero-stats + .glossary { margin-top: clamp(20px, 2.5vw, 32px); margin-bottom: 0; }

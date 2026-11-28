@@ -283,8 +283,8 @@ export function initExamples({ screen }, section = document.querySelector('#exam
       const first = selection.get().stretches[0];
       const chart = charts.find((item) => item.pieces.some((piece) => piece.key === first?.key || first?.pieces?.has(piece.key))) ?? charts[0];
       chartHost.replaceChildren(el('p', 'small', `${view.scale}.`), scoreKey(view));
-      cleanup.push(scoreChart(chartHost, chart, { view, selection, hover }));
-      if (view.charts.length > 1) chartHost.append(el('p', 'small', `${chart.name} of ${view.charts.length} is drawn here. The full example shows them all.`));
+      cleanup.push(scoreChart(chartHost, chart, { view, selection, hover, height: 96 }));
+      if (view.charts.length > 1) chartHost.append(el('p', 'small', `${chart.name} shown here. All tracks in the full example.`));
       const idle = readout.textContent;
       cleanup.push(hover.subscribe((item) => { readout.textContent = item?.tip ?? idle; }));
       const control = ruleControl(view, selection);
