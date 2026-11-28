@@ -1333,14 +1333,17 @@ nav a:hover { color: var(--signal-ink); }
 .brief { padding-bottom: clamp(20px, 3vw, 40px); }
 
 @media (min-width: 861px) {
-  #about .ill { height: clamp(108px, 18vh, 164px); margin-bottom: 12px; }
-}
-@media (min-width: 861px) and (max-height: 820px) {
-  .top { padding-block: 24px 18px; }
-  .linechart { margin-top: 42px; }
+  .top { padding-top: clamp(16px, 2vh, 24px); }
   #about > .shell { padding-top: 16px; }
   #about .how-title { margin-bottom: 12px; }
+  #about .ill { height: clamp(108px, 18vh, 164px); margin-bottom: 12px; }
   #about .top-line { margin-top: 16px; }
+}
+@media (min-width: 861px) and (max-height: 820px) {
+  .top { padding-bottom: 14px; }
+  .linechart { margin-top: 42px; }
+  #about .how-grid li { padding-top: 12px; }
+  #about .top-line { margin-top: 12px; }
 }
 
 #examples .section-head { margin-bottom: 8px; }
