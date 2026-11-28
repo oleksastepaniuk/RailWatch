@@ -7,7 +7,7 @@ The project explores whether Copernicus Sentinel-1 observations can help railway
 ## Project layout
 
 - `ml/` holds the Python environment and will house geospatial processing and analysis.
-- `web/` will host the inspection interface on GitHub Pages.
+- `web/` holds the project site and interactive inspection briefing published on GitHub Pages.
 - `docs/` is reserved for project notes and research.
 
 ## Environments
@@ -29,6 +29,6 @@ nvm use
 npm ci
 ```
 
-Run `npm run dev` to preview the static inspector report and `npm run build` to build it into `web/dist/`. The example data is in `web/public/data/sekeroba/`. The Pages workflow in `.github/workflows/pages.yml` publishes builds from `main` when the repository uses GitHub Actions as its Pages source. See [the app handoff](docs/inspector-app-handoff.md) for the dataset contract.
+Run `npm run dev` to preview the site and `npm run build` to build it into `web/dist/`. The page has a regional map of shaking, railways and field records, the Şekeroba inspection briefing with charts linked to the route map, and a summary of the research reports. The example data is in `web/public/data/sekeroba/` and the field damage catalog in `web/public/data/catalog/`. Map tiles come from Esri's Dark Gray Canvas, which needs no API key. The Pages workflow in `.github/workflows/pages.yml` publishes builds from `main` when the repository uses GitHub Actions as its Pages source. See [the app handoff](docs/inspector-app-handoff.md) for the dataset contract.
 
 See [Reproduce the inspector report](docs/reproduce-inspector-report.md) for the analysis commands and asset export. The [research reports](docs/research/README.md) document the measurements, validation cases, and wider coverage audits.
