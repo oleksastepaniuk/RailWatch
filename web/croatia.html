@@ -34,6 +34,7 @@
         <a href="#region">The event</a>
         <a href="#screen">The list</a>
         <a href="#inspection">First version</a>
+        <a href="#measured">Measurements</a>
         <a href="#field">On the ground</a>
         <a href="#data">Data</a>
         <a class="nav-out" href="https://github.com/oleksastepaniuk/RailWatch" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -159,9 +160,9 @@
     <section class="block" id="inspection" aria-labelledby="inspection-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">03 · The first version</p>
+          <p class="eyebrow">03 · First version</p>
           <h2 id="inspection-title">Ground movement alone missed the bridge</h2>
-          <p>The first version of RailWatch looked only at how the ground moved. It proposed one 300 m stretch and had no reading at the bridge. It stays here because the charts show why. Move across any of them to follow one spot on the map.</p>
+          <p>The first version of RailWatch looked only at how the ground moved. It proposed one 300 m stretch and had no reading at the bridge. The measurements below show where each radar view had usable readings.</p>
         </header>
         <ol class="result">
           <li><strong>13.7 km</strong><span>of railway checked, one spot every 100 m</span></li>
@@ -184,7 +185,7 @@
             </div>
           </div>
 
-          <div class="inspector-evidence" data-stepper="Evidence">
+          <div class="inspector-evidence" data-stepper="First version">
             <h3>The stretch the first version proposed</h3>
             <div class="segments is-single" id="segment-list">
               <div class="segment-card"><span class="segment-id">A</span><span class="segment-range">km 7.71–8.01</span><span class="segment-extent">300 m between the first and last of 4 consecutive positions</span><span class="segment-evidence">Track 146 0.60–0.76 cm · Track 124 0.66–0.93 cm · 9–10 controls</span></div>
@@ -206,34 +207,42 @@
               <div id="rule-strip" class="strip-host"></div>
             </div>
 
-            <div class="evidence" id="evidence" data-step-label="Satellite evidence">
-              <div class="evidence-top">
-                <h3>Satellite evidence</h3>
-                <ul class="key">
-                  <li><span class="swatch is-event"></span>Earthquake pair</li>
-                  <li><span class="swatch is-band"></span>Normal range from earlier pairs, the band</li>
-                  <li><span class="swatch is-flag"></span>Unusual: outside the band</li>
-                </ul>
-              </div>
-              <p class="small">Pre-earthquake pairs define local Tukey bands where at least eight controls were usable. The bands have no fixed confidence level.</p>
-              <div class="tabs" role="tablist" aria-label="Evidence type"></div>
-              <div class="evidence-body" id="evidence-body" role="tabpanel" tabindex="0">
-                <noscript>
-                  <img src="./petrinja/phase.png" alt="Two radar views of phase displacement and coherence compared with historical bands">
-                  <img src="./petrinja/tracking.png" alt="Two radar tracks and two window sizes using the 0.60 correlation cutoff">
-                  <img src="./petrinja/brightness.png" alt="VV and VH radar brightness changes in both views">
-                  <img src="./petrinja/terrain.png" alt="Modelled shaking and median terrain slope along the screened railway">
-                </noscript>
-              </div>
-              <details class="numbers">
-                <summary>Show the numbers for this view</summary>
-                <div class="evidence-table" tabindex="0"></div>
-              </details>
-              <p class="small">Sentinel-2 optical tracking was also run. The event pair gave no usable comparisons after the clear-pixel and matching checks.</p>
-            </div>
-
             <p class="field-note"><strong>Suggested check.</strong> Review track alignment, level and supporting ground through the stretch. The satellite measurements indicate differential ground motion near the railway. Field inspection determines whether the track was affected.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block is-raised" id="measured" aria-labelledby="measured-title">
+      <div class="shell">
+        <header class="section-head is-compact">
+          <p class="eyebrow">04 · The measurements</p>
+          <h2 id="measured-title">What the satellites measured</h2>
+          <p>Compare the event readings with earlier satellite pairs. Move along a chart to follow the same spot across measurements.</p>
+        </header>
+        <div class="evidence" id="evidence">
+          <div class="evidence-top">
+            <ul class="key">
+              <li><span class="swatch is-event"></span>Earthquake pair</li>
+              <li><span class="swatch is-band"></span>Normal range from earlier pairs, the band</li>
+              <li><span class="swatch is-flag"></span>Unusual: outside the band</li>
+            </ul>
+          </div>
+          <p class="small">Pre-earthquake pairs define local Tukey bands where at least eight controls were usable. The bands have no fixed confidence level.</p>
+          <div class="tabs" role="tablist" aria-label="Evidence type"></div>
+          <div class="evidence-body" id="evidence-body" role="tabpanel" tabindex="0">
+            <noscript>
+              <img src="./petrinja/phase.png" alt="Two radar views of phase displacement and coherence compared with historical bands">
+              <img src="./petrinja/tracking.png" alt="Two radar tracks and two window sizes using the 0.60 correlation cutoff">
+              <img src="./petrinja/brightness.png" alt="VV and VH radar brightness changes in both views">
+              <img src="./petrinja/terrain.png" alt="Modelled shaking and median terrain slope along the screened railway">
+            </noscript>
+          </div>
+          <details class="numbers">
+            <summary>Show the numbers for this view</summary>
+            <div class="evidence-table" tabindex="0"></div>
+          </details>
+          <p class="small">Sentinel-2 optical tracking was also run. The event pair gave no usable comparisons after the clear-pixel and matching checks.</p>
         </div>
       </div>
     </section>
@@ -241,7 +250,7 @@
     <section class="block" id="field" aria-labelledby="field-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">04 · On the ground</p>
+          <p class="eyebrow">05 · On the ground</p>
           <h2 id="field-title">The Kupa railway bridge</h2>
           <p>Damage was documented where the bridge meets the bank on the Sisak side, about km 6.7 on the checked railway.</p>
         </header>
@@ -279,7 +288,7 @@
     <section class="block is-raised" id="data" aria-labelledby="data-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">05 · Data</p>
+          <p class="eyebrow">06 · Data</p>
           <h2 id="data-title">Tables and sources</h2>
         </header>
         <div class="sources is-two">

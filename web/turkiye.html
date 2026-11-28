@@ -31,8 +31,10 @@
       </details>
       <nav aria-label="Sections">
         <a href="./index.html">Overview</a>
-        <a href="#footprint">Footprint</a>
-        <a href="#inspection">Inspection</a>
+        <a href="#footprint">The event</a>
+        <a href="#screen">The list</a>
+        <a href="#inspection">First version</a>
+        <a href="#measured">Measurements</a>
         <a href="#field">On the ground</a>
         <a href="#data">Data</a>
         <a class="nav-out" href="https://github.com/oleksastepaniuk/RailWatch" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -86,7 +88,7 @@
     <section class="block" id="footprint" aria-labelledby="footprint-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">01 · Footprint</p>
+          <p class="eyebrow">01 · The event</p>
           <h2 id="footprint-title">The shaken network</h2>
           <p>Southern Türkiye and northern Syria after the Pazarcık M7.8 and Elbistan M7.5 earthquakes of 6 February 2023. Railways, estimated shaking and what field teams later recorded on the ground.</p>
         </header>
@@ -194,9 +196,9 @@
     <section class="block is-raised" id="inspection" aria-labelledby="inspection-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">03 · Original pilot</p>
+          <p class="eyebrow">03 · First version</p>
           <h2 id="inspection-title">Original Track 21 pilot</h2>
-          <p>The pilot used a different rule and produced three stretches. Its measurements and charts explain the original Track 21 result.</p>
+          <p>The pilot used a different rule and produced three stretches. The measurements below show the radar and optical evidence from the same corridor.</p>
         </header>
         <ol class="result">
           <li><strong>4.4 km</strong><span>of railway screened, one position every 100 m</span></li>
@@ -219,7 +221,7 @@
             </div>
           </div>
 
-          <div class="inspector-evidence" data-stepper="Evidence">
+          <div class="inspector-evidence" data-stepper="First version">
             <h3>Proposed inspection segments</h3>
             <div class="segments" id="segment-list">
               <div class="segment-card"><span class="segment-id">A</span><span class="segment-range">km 1.75–2.05</span><span class="segment-extent">300 m · 3 consecutive positions</span><span class="segment-evidence">Range 3/3 · Azimuth 3/3 · VH 0/3</span></div>
@@ -242,33 +244,41 @@
               <div id="rule-strip" class="strip-host"></div>
             </div>
 
-            <div class="evidence" id="evidence" data-step-label="Satellite evidence">
-              <div class="evidence-top">
-                <h3>Satellite evidence</h3>
-                <ul class="key">
-                  <li><span class="swatch is-event"></span>Earthquake pair</li>
-                  <li><span class="swatch is-band"></span>Normal range from earlier pairs, the band</li>
-                  <li><span class="swatch is-flag"></span>Unusual: outside the band</li>
-                </ul>
-              </div>
-              <p class="small">Pre-earthquake pairs define local 1.5 × IQR screening bands. The bands have no fixed confidence level.</p>
-              <div class="tabs" role="tablist" aria-label="Evidence type"></div>
-              <div class="evidence-body" id="evidence-body" role="tabpanel" tabindex="0">
-                <noscript>
-                  <img src="./figures/offsets.png" width="1927" height="1096" alt="Four panels showing range and azimuth displacement differences on Tracks 14 and 21, with historical bands and gaps in coverage.">
-                  <img src="./figures/brightness.png" width="1927" height="1096" alt="Four panels comparing earthquake brightness with historical bands for VV and VH on Tracks 14 and 21.">
-                  <img src="./figures/phase.png" width="1927" height="543" alt="Coherence on the earthquake pair falls below the historical band on many sampled positions on both tracks.">
-                  <img src="./figures/optical.png" width="1927" height="543" alt="Two optical tracking plots comparing the earthquake line and historical bands for 320 m and 480 m matching windows.">
-                </noscript>
-              </div>
-              <details class="numbers">
-                <summary>Show the numbers for this view</summary>
-                <div class="evidence-table" tabindex="0"></div>
-              </details>
-            </div>
-
             <p class="field-note"><strong>Field checks.</strong> Check track alignment, levels, sleepers, ballast and supporting ground through these reaches and their approaches. Nearby 500 m comparisons overlap. Use field findings and railway operating procedures for clearance.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block is-raised" id="measured" aria-labelledby="measured-title">
+      <div class="shell">
+        <header class="section-head is-compact">
+          <p class="eyebrow">04 · The measurements</p>
+          <h2 id="measured-title">What the satellites measured</h2>
+          <p>Compare the event readings with earlier satellite pairs. Move along a chart to follow the same spot across measurements.</p>
+        </header>
+        <div class="evidence" id="evidence">
+          <div class="evidence-top">
+            <ul class="key">
+              <li><span class="swatch is-event"></span>Earthquake pair</li>
+              <li><span class="swatch is-band"></span>Normal range from earlier pairs, the band</li>
+              <li><span class="swatch is-flag"></span>Unusual: outside the band</li>
+            </ul>
+          </div>
+          <p class="small">Pre-earthquake pairs define local 1.5 × IQR screening bands. The bands have no fixed confidence level.</p>
+          <div class="tabs" role="tablist" aria-label="Evidence type"></div>
+          <div class="evidence-body" id="evidence-body" role="tabpanel" tabindex="0">
+            <noscript>
+              <img src="./figures/offsets.png" width="1927" height="1096" alt="Four panels showing range and azimuth displacement differences on Tracks 14 and 21, with historical bands and gaps in coverage.">
+              <img src="./figures/brightness.png" width="1927" height="1096" alt="Four panels comparing earthquake brightness with historical bands for VV and VH on Tracks 14 and 21.">
+              <img src="./figures/phase.png" width="1927" height="543" alt="Coherence on the earthquake pair falls below the historical band on many sampled positions on both tracks.">
+              <img src="./figures/optical.png" width="1927" height="543" alt="Two optical tracking plots comparing the earthquake line and historical bands for 320 m and 480 m matching windows.">
+            </noscript>
+          </div>
+          <details class="numbers">
+            <summary>Show the numbers for this view</summary>
+            <div class="evidence-table" tabindex="0"></div>
+          </details>
         </div>
       </div>
     </section>
@@ -276,7 +286,7 @@
     <section class="block" id="field" aria-labelledby="field-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">03 · On the ground</p>
+          <p class="eyebrow">05 · On the ground</p>
           <h2 id="field-title">The documented Şekeroba crossing</h2>
           <p>Field comparison · km 2.20 · 37.27050° N, 36.78334° E</p>
         </header>
@@ -310,7 +320,7 @@
     <section class="block is-raised" id="data" aria-labelledby="data-title">
       <div class="shell">
         <header class="section-head">
-          <p class="eyebrow">04 · Data</p>
+          <p class="eyebrow">06 · Data</p>
           <h2 id="data-title">Tables and sources</h2><p><a href="./data/sekeroba/unified-reaches.csv" download>Shared section scores</a> · <a href="./data/sekeroba/unified-quiet.csv" download>Matched historical replay</a></p>
         </header>
         <div class="sources is-three">
