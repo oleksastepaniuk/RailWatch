@@ -1,0 +1,137 @@
+{
+ "site": "gr-thessaly-larissa",
+ "line": "e85",
+ "lineName": "Athens–Thessaloniki main line",
+ "lengthKm": 141.71,
+ "snapshot": "2026-11-28",
+ "passes": [
+  {
+   "id": "20260823_20260829",
+   "maxDiff": 0.92,
+   "flagged": 0,
+   "usable": 989,
+   "samples": 1418,
+   "controls": 0
+  },
+  {
+   "id": "20260829_20260904",
+   "maxDiff": 1.77,
+   "flagged": 0,
+   "usable": 991,
+   "samples": 1418,
+   "controls": 1
+  },
+  {
+   "id": "20260904_20260910",
+   "maxDiff": 1.39,
+   "flagged": 0,
+   "usable": 993,
+   "samples": 1418,
+   "controls": 2
+  },
+  {
+   "id": "20260910_20260916",
+   "maxDiff": 1.32,
+   "flagged": 2,
+   "usable": 988,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20260916_20260922",
+   "maxDiff": 0.63,
+   "flagged": 0,
+   "usable": 981,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20260922_20260928",
+   "maxDiff": 0.74,
+   "flagged": 0,
+   "usable": 986,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20260928_20261004",
+   "maxDiff": 0.59,
+   "flagged": 0,
+   "usable": 994,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261004_20261010",
+   "maxDiff": 1.6,
+   "flagged": 4,
+   "usable": 992,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261010_20261016",
+   "maxDiff": 1.1,
+   "flagged": 0,
+   "usable": 983,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261016_20261022",
+   "maxDiff": 0.92,
+   "flagged": 0,
+   "usable": 991,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261022_20261028",
+   "maxDiff": 5.4,
+   "flagged": 12,
+   "usable": 902,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261028_20261103",
+   "maxDiff": 0.55,
+   "flagged": 0,
+   "usable": 979,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261103_20261109",
+   "maxDiff": 1.08,
+   "flagged": 0,
+   "usable": 981,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261109_20261115",
+   "maxDiff": 0.85,
+   "flagged": 0,
+   "usable": 976,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261115_20261121",
+   "maxDiff": 0.87,
+   "flagged": 0,
+   "usable": 961,
+   "samples": 1418,
+   "controls": 3
+  },
+  {
+   "id": "20261121_20261127",
+   "maxDiff": 0.83,
+   "flagged": 0,
+   "usable": 941,
+   "samples": 1418,
+   "controls": 3
+  }
+ ]
+}

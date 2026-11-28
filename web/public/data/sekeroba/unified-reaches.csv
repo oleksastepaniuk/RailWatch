@@ -1,0 +1,10 @@
+route,reach_start_m,sample_cells,lon,lat,calibrated_cells,evidence_families,family_count,max_flagged_cells,outcome,reach_end_m,contrast,family,flagged_cells,measured_cells,neighbor_flagged_cells,neighbor_measured_cells,event_pair,water_lead,original_review_rule,fold_cutoff,previous_report_area
+Şekeroba,4000,5,36.791154,37.287406,5,"ground_motion, surface_change",2,5,localized_imagery_review,4450.0,0.5,surface_change,5,5,5,10,20230128/20230209,False,True,0.3,False
+Şekeroba,0,5,36.777004,37.253285,5,"ground_motion, surface_change",2,5,localized_imagery_review,500.0,0.4,surface_change,4,5,4,10,20230128/20230209,False,True,0.3,False
+Şekeroba,2000,5,36.783344,37.270502,5,"ground_motion, surface_change",2,5,localized_imagery_review,2500.0,0.4,surface_change,4,5,8,20,20230128/20230209,False,True,0.3,True
+Şekeroba,3000,5,36.787247,37.278955,5,"ground_motion, surface_change",2,5,localized_imagery_review,3500.0,0.4,ground_motion,5,5,12,20,20230128/20230209,False,True,0.3,True
+Şekeroba,1500,5,36.781409,37.266271,5,"ground_motion, surface_change",2,5,below_localized_cutoff,2000.0,0.3,ground_motion,5,5,14,20,20230129/20230210,False,True,0.3,True
+Şekeroba,3500,5,36.7892,37.283181,5,"ground_motion, surface_change",2,5,below_localized_cutoff,4000.0,0.2,ground_motion,2,2,8,10,20230129/20230210,False,True,0.3,True
+Şekeroba,500,5,36.777872,37.257734,5,"ground_motion, surface_change",2,5,below_localized_cutoff,1000.0,0.133333,ground_motion,5,5,13,15,20230128/20230209,False,True,0.3,False
+Şekeroba,1000,5,36.779443,37.262049,5,"ground_motion, surface_change",2,5,below_localized_cutoff,1500.0,0.1,surface_change,3,5,10,20,20230128/20230209,False,True,0.3,False
+Şekeroba,2500,5,36.785295,37.274729,5,"ground_motion, surface_change",2,5,below_localized_cutoff,3000.0,0.1,surface_change,3,5,10,20,20230128/20230209,False,True,0.3,True

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RailWatch inspection briefing for 4.4 km of railway near Türkoğlu after the Türkiye–Syria earthquakes of 6 February 2023. The shared rule shortlisted four sections, including the documented damage location.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071a1f'/%3E%3Cpath d='M4 13h24M4 19h24' stroke='%239fd3bd' stroke-width='2'/%3E%3Cpath d='M8 10v12M16 10v12M24 10v12' stroke='%234a7780' stroke-width='2'/%3E%3Crect x='12' y='11' width='10' height='10' rx='2' fill='%23f0764c'/%3E%3C/svg%3E">
+  <meta property="og:title" content="RailWatch | Türkiye: railway inspection after the 2023 earthquakes">
+  <meta property="og:description" content="4.4 km of railway near Türkoğlu screened with Copernicus Sentinel-1 and Sentinel-2 after the earthquakes of 6 February 2023.">
+  <meta property="og:type" content="website">
+  <title>RailWatch | Türkiye, Kahramanmaraş earthquakes 2023</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="RailWatch, overview">Rail<span>Watch</span></a>
+      <details class="nav-switch">
+        <summary><span class="nav-switch-hint">Example</span><strong>Türkiye</strong><span class="nav-switch-kind">Earthquake · 2023</span></summary>
+        <div class="nav-switch-menu">
+          <ul aria-label="Examples">
+            <li><a href="./turkiye.html" aria-current="page"><strong>Türkiye</strong><span>Earthquake · 2023</span></a></li>
+            <li><a href="./croatia.html"><strong>Croatia</strong><span>Earthquake · 2020</span></a></li>
+            <li><a href="./greece.html"><strong>Greece</strong><span>Earthquake · 2021</span></a></li>
+            <li><a href="./storm-daniel.html"><strong>Greece</strong><span>Flood · 2023</span></a></li>
+            <li><a href="./ahr-valley.html"><strong>Germany</strong><span>Flood · 2021</span></a></li>
+          </ul>
+          <a class="nav-switch-all" href="./index.html#examples">All examples on the map</a>
+        </div>
+      </details>
+      <nav aria-label="Sections">
+        <a href="./index.html">Overview</a>
+        <a href="#footprint">Footprint</a>
+        <a href="#inspection">Inspection</a>
+        <a href="#field">On the ground</a>
+        <a href="#data">Data</a>
+        <a class="nav-out" href="https://github.com/oleksastepaniuk/RailWatch" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="shell">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Example · Türkiye · 6 February 2023 · Pazarcık Mw 7.8 and Elbistan Mw 7.5</p>
+            <h1>4.4 km of railway near Türkoğlu, <em>four sections for imagery review</em></h1>
+            <p class="lede">The shared screen shortlisted four sections totaling 1.95 km. The photographed track damage at the Şekeroba crossing lies in section C, km 2.00–2.50.</p>
+            <p class="hero-actions">
+              <a class="button" href="#screen">See the shortlist <span aria-hidden="true">→</span></a>
+              <a class="button is-quiet" href="#field">What is known on the ground</a>
+            </p>
+          </div>
+          <figure class="hero-map">
+            <a class="shot" href="#screen"><img src="./gallery/tour-map.webp" alt="Regional shaking map and the assessed railway near Türkoğlu"></a>
+            <figcaption>Regional shaking and the screened corridor near Türkoğlu. USGS ShakeMap · © OpenStreetMap contributors.</figcaption>
+          </figure>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Shortlisted for imagery review in four sections</dt><dd>1.95 km</dd></div>
+          <div><dt>From the earthquakes to the last satellite acquisition used in this example</dt><dd>4 days</dd></div>
+          <div><dt>Of 13,160 railway positions in the shaken area are measurable by radar offsets or optical tracking</dt><dd>87.4%</dd></div>
+          <div><dt>Field records collected to check the screen against</dt><dd>327</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="footprint" aria-labelledby="footprint-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">01 · Footprint</p>
+          <h2 id="footprint-title">The shaken network</h2>
+          <p>Southern Türkiye and northern Syria after the Pazarcık M7.8 and Elbistan M7.5 earthquakes of 6 February 2023. Railways, estimated shaking and what field teams later recorded on the ground.</p>
+        </header>
+        <div class="map-layout">
+          <div class="map-frame">
+            <div id="regional-map" class="map is-regional" role="region" aria-label="Map of estimated shaking, railways and field records"></div>
+            <noscript><img src="./data/sekeroba/regional-preview.png" width="1845" height="1445" alt="Regional map showing estimated shaking, railway lines, and the satellite assessment footprint near Kahramanmaraş."></noscript>
+            <div class="map-tools">
+              <fieldset class="layer-toggles">
+                <legend class="visually-hidden">Map layers</legend>
+                <label><input type="checkbox" id="layer-shaking" checked> Shaking</label>
+                <label><input type="checkbox" id="layer-rail" checked> Railways</label>
+                <label><input type="checkbox" id="layer-records" checked> Field records</label>
+              </fieldset>
+              <div class="map-jumps">
+                <button type="button" class="chip" id="zoom-corridor">Zoom to the worked example</button>
+                <button type="button" class="chip" id="zoom-home">Whole footprint</button>
+              </div>
+            </div>
+          </div>
+          <aside class="map-side" aria-label="Map key and field records">
+            <div class="panel">
+              <h3>Reading the map</h3>
+              <ul class="key is-stacked on-map">
+                <li><span class="swatch mmi6"></span>MMI VI, strong shaking</li>
+                <li><span class="swatch mmi7"></span>MMI VII</li>
+                <li><span class="swatch mmi8"></span>MMI VIII and above</li>
+                <li><span class="swatch rail-line"></span>Railway</li>
+                <li><span class="swatch footprint"></span>Satellite assessment footprint</li>
+                <li><span class="swatch epicentre-key"></span>Epicentre</li>
+              </ul>
+              <p class="small">Shading shows the higher estimated intensity from either earthquake. Only the outlined 4.4 km corridor has local satellite analysis so far. The rail network around it is context.</p>
+            </div>
+            <div class="panel">
+              <h3>Field records</h3>
+              <p class="small">327 observations from reconnaissance and restoration reports, 20 of them on railway assets. Railway records carry a white ring.</p>
+              <div class="chips" id="record-filters"></div>
+              <label class="switch"><input type="checkbox" id="railway-only"> Railway assets only</label>
+              <p class="small" id="record-count" aria-live="polite"></p>
+            </div>
+            <div class="panel is-detail" id="record-detail" aria-live="polite">
+              <p class="idle">Select a dot to read what the field team recorded there, with the source and figure to look up.</p>
+            </div>
+          </aside>
+        </div>
+        <p class="downloads">Field damage catalog · <a href="./data/catalog/railwatch_damage_catalog.csv" download>CSV</a> · <a href="./data/catalog/railwatch_damage_catalog.geojson" download>GeoJSON</a> <span class="small">Records marked “visited, condition not reported” are not evidence of no damage.</span></p>
+        <figure class="timeline is-spaced">
+          <figcaption>
+            <h3>When the evidence arrived</h3>
+            <p>The last Sentinel-1 pass used in this retrospective example was acquired on 10 February, four days after the earthquakes. We did not measure live report turnaround.</p>
+          </figcaption>
+          <ol>
+            <li><time>25 January</time><span>Sentinel-2 image before</span></li>
+            <li><time>28–29 January</time><span>Sentinel-1 passes before, Tracks 14 and 21</span></li>
+            <li class="is-event"><time>6 February 2023</time><span>Pazarcık M7.8 at 01:17 UTC, Elbistan M7.5 at 10:24 UTC</span></li>
+            <li><time>9 February · day 3</time><span>Sentinel-1 Track 14 and Sentinel-2 after</span></li>
+            <li class="is-ready"><time>10 February · day 4</time><span>Sentinel-1 Track 21 after.</span></li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block is-raised" id="screen" aria-labelledby="screen-title" data-case="data/sekeroba" data-route="unified-route.geojson" data-top="4" data-mark="Şekeroba:2200:37.27050215568919:36.783343469323704:Documented track damage">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">02 · The list</p>
+          <h2 id="screen-title">Where to look first</h2>
+          <p>The same fixed-section rule used across the five-case replay. The cutoff for Türkiye was fitted using quiet pairs from the other four cases.</p>
+        </header>
+        <div class="case-layout">
+          <div class="case-map-col">
+            <div class="map-frame">
+              <div id="case-map" class="map is-case" role="region" aria-label="Satellite map of the checked railway with the listed stretches in orange"></div>
+              <noscript><p>Shortlisted sections: A km 4.00–4.45, B km 0.00–0.50, C km 2.00–2.50 and D km 3.00–3.50.</p></noscript>
+              <ul class="key map-key">
+                <li><span class="swatch is-segment"></span>On the list</li>
+                <li><span class="swatch assessed"></span>Checked railway</li>
+                <li data-water-key hidden><span class="swatch is-lead"></span>Next to mapped flood water</li>
+              <li><span class="swatch is-mark"></span>Documented damage</li>
+              </ul>
+            </div>
+          </div>
+          <div class="case-side">
+            <div id="case-rule">
+              <div class="rule-control"><p class="rule-label">Selection rule</p><p class="rule-say">A section makes the list when its share of flagged cells exceeds the nearby share by more than <strong>30 percentage points</strong>.</p></div>
+            </div>
+            <p class="small">The line is cut into 500 m stretches and each stretch into 100 m spots. A spot counts as changed when what the satellites measured there is outside its normal range. Move the slider to see how the list grows or shrinks.</p>
+            <div class="case-score" id="case-score">
+
+            </div>
+            <p class="case-readout" id="case-readout" aria-live="polite">Move across the bars or the map to read one stretch.</p>
+            <h3>Top of the list</h3>
+            <div class="case-stretches" id="case-stretches"></div>
+            <details class="case-all" id="case-all">
+              <summary>All stretches on the list</summary>
+              <div class="table-scroll"></div>
+            </details>
+            <p class="small">The photographed damage at km 2.20 lies in section C. Unusual Track 14 coherence loss flagged 4 of 5 cells in that section and 8 of 20 nearby.</p>
+          </div>
+        </div>
+        <p class="field-note"><strong>Suggested check.</strong> Compare before-and-after pictures and the railway company’s records at the listed stretches. Being off the list does not clear a stretch, and sending a crew needs more evidence than this.</p>
+      </div>
+    </section>
+
+    <section class="block is-raised" id="inspection" aria-labelledby="inspection-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">03 · Original pilot</p>
+          <h2 id="inspection-title">Original Track 21 pilot</h2>
+          <p>The pilot used a different rule and produced three stretches. Its measurements and charts explain the original Track 21 result.</p>
+        </header>
+        <ol class="result">
+          <li><strong>4.4 km</strong><span>of railway screened, one position every 100 m</span></li>
+          <li><strong>1.4 km</strong><span>proposed for a first inspection, in three segments</span></li>
+          <li><strong>km 2.20</strong><span>documented track damage, inside segment B</span></li>
+        </ol>
+        <details class="glossary">
+          <summary>New to satellite radar? The terms on this page in plain words</summary>
+          <dl>
+            <div><dt>Sentinel-1</dt><dd>A European radar satellite. It sees through cloud and at night and returns to the same ground on a fixed schedule.</dd></div>
+            <div><dt>Sentinel-2</dt><dd>A European optical satellite. Its pictures have 10 m pixels.</dd></div>
+            <div><dt>Offset tracking</dt><dd>Finding how far a small patch of an image moved between two passes.</dd></div>
+            <div><dt>Range and azimuth</dt><dd>The two directions in which a radar measures a shift: towards or away from the satellite, and along its flight path.</dd></div>
+            <div><dt>VH brightness</dt><dd>How strongly the ground returns the radar signal in one polarisation. It changes when the surface is disturbed.</dd></div>
+            <div><dt>Coherence</dt><dd>How alike the radar signal is between two passes, from 0 to 1. When it is low, the most precise radar measurements stop working.</dd></div>
+            <div><dt>Band</dt><dd>The normal range for one position, from eight to ten satellite pairs before the earthquake.</dd></div>
+            <div><dt>Track 14, Track 21</dt><dd>Two Sentinel-1 orbits that view the corridor from opposite sides.</dd></div>
+            <div><dt>MMI</dt><dd>Modified Mercalli Intensity, a scale of how hard the ground shook. VI is strong, VIII is severe.</dd></div>
+            <div><dt>km on this page</dt><dd>Distance along the railway from the south end of the corridor.</dd></div>
+          </dl>
+        </details>
+        <div class="inspector">
+          <div class="inspector-map">
+            <div class="map-frame">
+              <div id="route-map" class="map is-route" role="region" aria-label="Satellite map of the assessed railway with proposed inspection segments A, B and C"></div>
+              <noscript><img src="./figures/satellite.png" width="1763" height="1640" alt="True-colour satellite map with the assessed railway in white and proposed inspection segments A, B and C in orange."></noscript>
+              <ul class="key map-key">
+                <li><span class="swatch is-segment"></span>Proposed inspections A–C</li>
+                <li><span class="swatch assessed"></span>Assessed railway</li>
+                <li><span class="swatch context"></span>Railway beyond the assessment</li>
+              </ul>
+            </div>
+            <div class="panel readout" id="position-readout" aria-live="polite">
+              <p class="idle">Move across a chart, the strip or the route to read one position. Click to hold it there.</p>
+            </div>
+          </div>
+
+          <div class="inspector-evidence" data-stepper="Evidence">
+            <h3>Proposed inspection segments</h3>
+            <div class="segments" id="segment-list">
+              <div class="segment-card"><span class="segment-id">A</span><span class="segment-range">km 1.75–2.05</span><span class="segment-extent">300 m · 3 consecutive positions</span><span class="segment-evidence">Range 3/3 · Azimuth 3/3 · VH 0/3</span></div>
+              <div class="segment-card"><span class="segment-id">B</span><span class="segment-range">km 2.15–2.55</span><span class="segment-extent">400 m · 4 consecutive positions</span><span class="segment-evidence">Range 4/4 · Azimuth 1/4 · VH 4/4</span></div>
+              <div class="segment-card"><span class="segment-id">C</span><span class="segment-range">km 2.95–3.65</span><span class="segment-extent">700 m · 7 consecutive positions</span><span class="segment-evidence">Range 6/7 · Azimuth 3/7 · VH 7/7</span></div>
+            </div>
+
+            <div class="rule" data-step-label="Selection rule">
+              <div class="rule-text">
+                <h3>Selection rule</h3>
+                <p>At least two of three measurements exceed their local historical bands at three consecutive 100 m positions or more. The three measurements are Track 21 range, azimuth and VH brightness. They can share sources of error. Mapped boundaries extend 50 m past the first and last selected positions.</p>
+              </div>
+              <p class="small band-note">The band is the normal range for one position: what the same measurement showed there in eight to ten satellite pairs before the earthquake.</p>
+              <ul class="key">
+                <li><span class="swatch is-outside"></span>Unusual: outside the normal range</li>
+                <li><span class="swatch is-within"></span>Normal</li>
+                <li><span class="swatch is-gap"></span>No satellite reading</li>
+                <li><span class="swatch is-short"></span>Unusual, but fewer than 3 positions in a row</li>
+              </ul>
+              <div id="rule-strip" class="strip-host"></div>
+            </div>
+
+            <div class="evidence" id="evidence" data-step-label="Satellite evidence">
+              <div class="evidence-top">
+                <h3>Satellite evidence</h3>
+                <ul class="key">
+                  <li><span class="swatch is-event"></span>Earthquake pair</li>
+                  <li><span class="swatch is-band"></span>Normal range from earlier pairs, the band</li>
+                  <li><span class="swatch is-flag"></span>Unusual: outside the band</li>
+                </ul>
+              </div>
+              <p class="small">Pre-earthquake pairs define local 1.5 × IQR screening bands. The bands have no fixed confidence level.</p>
+              <div class="tabs" role="tablist" aria-label="Evidence type"></div>
+              <div class="evidence-body" id="evidence-body" role="tabpanel" tabindex="0">
+                <noscript>
+                  <img src="./figures/offsets.png" width="1927" height="1096" alt="Four panels showing range and azimuth displacement differences on Tracks 14 and 21, with historical bands and gaps in coverage.">
+                  <img src="./figures/brightness.png" width="1927" height="1096" alt="Four panels comparing earthquake brightness with historical bands for VV and VH on Tracks 14 and 21.">
+                  <img src="./figures/phase.png" width="1927" height="543" alt="Coherence on the earthquake pair falls below the historical band on many sampled positions on both tracks.">
+                  <img src="./figures/optical.png" width="1927" height="543" alt="Two optical tracking plots comparing the earthquake line and historical bands for 320 m and 480 m matching windows.">
+                </noscript>
+              </div>
+              <details class="numbers">
+                <summary>Show the numbers for this view</summary>
+                <div class="evidence-table" tabindex="0"></div>
+              </details>
+            </div>
+
+            <p class="field-note"><strong>Field checks.</strong> Check track alignment, levels, sleepers, ballast and supporting ground through these reaches and their approaches. Nearby 500 m comparisons overlap. Use field findings and railway operating procedures for clearance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="field" aria-labelledby="field-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">03 · On the ground</p>
+          <h2 id="field-title">The documented Şekeroba crossing</h2>
+          <p>Field comparison · km 2.20 · 37.27050° N, 36.78334° E</p>
+        </header>
+        <div class="field-layout">
+          <div class="field-copy">
+            <div class="verdict">
+              <h3>The shared shortlist includes the documented crossing.</h3>
+              <p>The photographed damage at km 2.20 falls in shared section C, km 2.00–2.50. The table below shows separate measurements from the original Track 21 pilot, which also shortlisted the crossing in pilot segment B.</p>
+            </div>
+            <div id="field-strip" class="strip-host"></div>
+            <table id="field-table">
+              <caption>Track 21 at km 2.20</caption>
+              <thead><tr><th scope="col">Evidence</th><th scope="col">Event pair</th><th scope="col">Historical band</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Range difference</th><td class="is-outside">−29 cm</td><td>±9.1 cm</td></tr>
+                <tr><th scope="row">Azimuth difference</th><td class="is-outside">+132 cm</td><td>±99 cm</td></tr>
+                <tr><th scope="row">VH brightness change</th><td class="is-outside">2.14 dB</td><td>1.45–1.96 dB</td></tr>
+              </tbody>
+            </table>
+            <p>The İTÜ field photograph shows displaced track at the site. Track 14 and both optical window sizes stayed within their bands here, and low coherence reduced the usefulness of phase measurements. Field outcomes for the other proposed reaches remain unknown.</p>
+            <p><a class="button is-quiet" href="https://haberler.itu.edu.tr/docs/default-source/default-document-library/2023_itu_subat_2023_deprem_son_raporu.pdf#page=20" rel="noopener">View the original field photograph · Figure 1.13 <span aria-hidden="true">↗</span></a></p>
+          </div>
+          <div class="map-frame">
+            <p class="small">Original pilot map · segment B</p>
+            <div id="field-map" class="map is-field" role="region" aria-label="Satellite map of the documented Şekeroba crossing inside the original pilot segment B"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block is-raised" id="data" aria-labelledby="data-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">04 · Data</p>
+          <h2 id="data-title">Tables and sources</h2><p><a href="./data/sekeroba/unified-reaches.csv" download>Shared section scores</a> · <a href="./data/sekeroba/unified-quiet.csv" download>Matched historical replay</a></p>
+        </header>
+        <div class="sources is-three">
+          <div>
+            <h3>Download</h3>
+            <ul class="plain">
+              <li><a href="./data/sekeroba/evidence.json" download>Evidence, all twelve panels</a>, JSON</li>
+              <li><a href="./data/sekeroba/segments.geojson" download>Proposed segments</a>, GeoJSON</li>
+              <li><a href="./data/sekeroba/samples.geojson" download>Sampled positions</a>, GeoJSON</li>
+              <li>Field damage catalog, <a href="./data/catalog/railwatch_damage_catalog.csv" download>CSV</a> and <a href="./data/catalog/railwatch_damage_catalog.geojson" download>GeoJSON</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Satellite and context</h3>
+            <ul class="plain">
+              <li>Copernicus Sentinel-1, Tracks 14 and 21</li>
+              <li>Copernicus Sentinel-2, optical tracking and the map image</li>
+              <li>USGS ShakeMap for <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz/shakemap" rel="noopener">Pazarcık</a> and <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000jlqa/shakemap" rel="noopener">Elbistan</a></li>
+              <li>Railway geometry <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap contributors</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Field evidence</h3>
+            <ul class="plain">
+              <li><a href="https://haberler.itu.edu.tr/docs/default-source/default-document-library/2023_itu_subat_2023_deprem_son_raporu.pdf#page=20" rel="noopener">İTÜ reconnaissance report</a>, February 2023</li>
+              <li><a href="https://geerassociation.org/components/com_geer_reports/geerfiles/GEER_2023_Turkey_Earthquake_FullReport_ReducedSize.pdf" rel="noopener">GEER-EERI 2023 report</a>, doi:10.18118/G6PM34</li>
+              <li><a href="https://openjicareport.jica.go.jp/pdf/12390621.pdf" rel="noopener">JICA and TCDD railway restoration report</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">Contains modified Copernicus Sentinel data 2023.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p><strong>Rail<span>Watch</span></strong> · Example briefing · Türkiye 2023 · 12th CASSINI Hackathon</p>
+      <p><a href="./index.html">Overview</a> · <a href="./index.html#examples">All examples</a> · <a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+  <script type="module" src="./src/turkiye-main.js"></script>
+</body>
+</html>
