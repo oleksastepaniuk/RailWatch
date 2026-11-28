@@ -189,7 +189,7 @@ function mountPanels(options, extras = () => []) {
         ['Largest reading', `${formatValue(panel, largest.event)} at km ${formatKm(largest.chainage_m)}`],
       ]);
       dispose();
-      dispose = panelChart(host, panel, { ...shared, ...quiet(), height: 220 });
+      dispose = panelChart(host, { ...panel, title: option.label }, { ...shared, ...quiet(), height: 220 });
     };
     select.addEventListener('change', update);
     controls.append(field('Measurement', select), ...extras());
@@ -204,22 +204,22 @@ const TRACK_14 = 'Sentinel-1 SLC · Track 14, ascending · 28 January–9 Februa
 const OPTICAL = 'Sentinel-2 L2A, band 8 · 25 January–9 February 2023';
 
 const mountTracking = mountPanels([
-  { panel: 'Track 21 range', label: 'Radar range, Track 21', scene: TRACK_21 },
-  { panel: 'Track 21 azimuth', label: 'Radar azimuth, Track 21', scene: TRACK_21 },
-  { panel: 'Track 14 range', label: 'Radar range, Track 14', scene: TRACK_14 },
-  { panel: 'Track 14 azimuth', label: 'Radar azimuth, Track 14', scene: TRACK_14 },
-  { panel: 'Optical 320 m', label: 'Optical, 320 m window', scene: OPTICAL },
-  { panel: 'Optical 480 m', label: 'Optical, 480 m window', scene: OPTICAL },
+  { panel: 'Track 21 range', label: 'Radar range difference · Track 21', scene: TRACK_21 },
+  { panel: 'Track 21 azimuth', label: 'Radar azimuth difference · Track 21', scene: TRACK_21 },
+  { panel: 'Track 14 range', label: 'Radar range difference · Track 14', scene: TRACK_14 },
+  { panel: 'Track 14 azimuth', label: 'Radar azimuth difference · Track 14', scene: TRACK_14 },
+  { panel: 'Optical 320 m', label: 'Optical displacement difference · 320 m window', scene: OPTICAL },
+  { panel: 'Optical 480 m', label: 'Optical displacement difference · 480 m window', scene: OPTICAL },
 ]);
 
 const RTC_21 = 'Sentinel-1 RTC · Track 21 · 29 January–10 February 2023';
 const RTC_14 = 'Sentinel-1 RTC · Track 14 · 28 January–9 February 2023';
 
 const mountBrightness = mountPanels([
-  { panel: 'Track 21 VH', label: 'VH, Track 21', scene: RTC_21 },
-  { panel: 'Track 21 VV', label: 'VV, Track 21', scene: RTC_21 },
-  { panel: 'Track 14 VH', label: 'VH, Track 14', scene: RTC_14 },
-  { panel: 'Track 14 VV', label: 'VV, Track 14', scene: RTC_14 },
+  { panel: 'Track 21 VH', label: 'Radar brightness change (VH) · Track 21', scene: RTC_21 },
+  { panel: 'Track 21 VV', label: 'Radar brightness change (VV) · Track 21', scene: RTC_21 },
+  { panel: 'Track 14 VH', label: 'Radar brightness change (VH) · Track 14', scene: RTC_14 },
+  { panel: 'Track 14 VV', label: 'Radar brightness change (VV) · Track 14', scene: RTC_14 },
 ], () => [el('p', 'impl-equation', 'median | 10 × log₁₀ (after ÷ before) |')]);
 
 function mountCoherence({ controls, stats, graphic, scene }, { panels, shared }) {
@@ -319,15 +319,15 @@ const STEPS = [
     id: 'tracking',
     scene: TRACK_21,
     title: 'Match image patches before and after',
-    text: 'Software follows small patches of the picture from one pass to the next and measures how far each one moved. It still works after strong shaking, when the finest radar method fails.',
+    text: 'Each reading compares the motion of two image patches centred 500 m apart. Radar range is along the viewing direction. Radar azimuth is along the flight path. For optical tracking, 320 m and 480 m are the sizes of the patches being matched.',
     link: [`${REPORTS}research/sekeroba_reproducibility_pilot_2026-11-27.md`, 'Read the Şekeroba pilot'],
     mount: mountTracking,
   },
   {
     id: 'brightness',
     scene: RTC_21,
-    title: 'Measure how the radar return changed',
-    text: 'We compare how bright the radar picture is before and after the earthquake, over each 500 m of line.',
+    title: 'Measure radar brightness change',
+    text: 'Each reading is the median absolute change in radar brightness, in decibels, across a 500 m railway section and its 120 m buffer. VV and VH are two radar polarizations.',
     link: [`${REPORTS}reproduce-inspector-report.md`, 'Reproduce the measurement tables'],
     mount: mountBrightness,
   },

@@ -169,6 +169,15 @@ function trackInteraction(target, { scale, lengthM, cursor, pin }) {
   });
 }
 
+/** Keep dataset titles as keys and give brightness charts a descriptive heading. */
+export function evidenceTitle(panel) {
+  if (panel.metric !== 'brightness') return panel.title;
+  const match = /^Track (\d+) (VV|VH)(?: brightness(?: change)?)?(, .+)?$/.exec(panel.title);
+  if (!match) return panel.title;
+  const [, track, polarization, suffix = ''] = match;
+  return `Radar brightness change (${polarization}) · Track ${track}${suffix.replace(/^, /, ' · ')}`;
+}
+
 /**
  * One evidence panel: the earthquake pair as a line, the historical band as
  * an area, and positions outside the band as dots.
@@ -179,7 +188,8 @@ export function panelChart(host, panel, {
 }) {
   host.classList.add('chart');
   const head = el('div', 'chart-head');
-  const title = el('h4', 'chart-title', panel.title);
+  const heading = evidenceTitle(panel);
+  const title = el('h4', 'chart-title', heading);
   const readout = el('p', 'chart-readout');
   head.append(title, readout);
   const plot = el('div', 'chart-plot');
@@ -204,7 +214,7 @@ export function panelChart(host, panel, {
 
   const root = svgEl('svg', {
     class: 'chart-svg', height, role: 'img', tabindex: 0,
-    'aria-label': `${panel.title}. ${banded ? 'Earthquake pair against the historical band along the railway' : 'Values along the railway'}. ${summary}. Arrow keys step through positions.`,
+    'aria-label': `${heading}. ${banded ? 'Earthquake pair against the historical band along the railway' : 'Values along the railway'}. ${summary}. Arrow keys step through positions.`,
   });
   plot.append(root);
 

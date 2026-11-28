@@ -4,7 +4,7 @@ import { createSelection, scoreChart, scoreKey } from './viewer.js';
 const MEASUREMENTS = [
   ['Track 14 coherence', 'Track 14 · radar coherence'],
   ['Track 21 range', 'Track 21 · 500 m range difference'],
-  ['Track 21 VH', 'Track 21 · radar brightness change'],
+  ['Track 21 VH', 'Radar brightness change (VH) · Track 21'],
 ];
 
 export function initTour({ panels, lengthM }, view) {

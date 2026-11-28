@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import {
-  createStore, el, formatBand, formatKm, formatValue, panelChart, ruleStrip,
+  createStore, el, evidenceTitle, formatBand, formatKm, formatValue, panelChart, ruleStrip,
 } from './charts.js';
 import { baseTiles, calmMap, labelTiles, quietScrollZoom } from './map-kit.js';
 
@@ -29,7 +29,7 @@ const TABS = [
     label: 'Phase consistency',
     heading: 'Sentinel-1 phase consistency',
     dates: 'Same Sentinel-1 event dates · ten controls per track',
-    text: 'Coherence fell below its historical band at 26 of 45 positions on Track 14 and 44 of 45 on Track 21. This broad decline shows where phase-based displacement is likely unreliable. It did not drive the inspection rule.',
+    text: 'Coherence fell below its historical band at 26 of 45 positions on Track 14 and 44 of 45 on Track 21. This broad decline shows where phase-based displacement is likely unreliable. Coherence was outside the original Track 21 rule. Track 14 coherence loss drove the crossing section in the shared replay.',
     panels: ['Track 21 coherence', 'Track 14 coherence'],
   },
   {
@@ -145,7 +145,7 @@ function positionReadout(host, { drivers, rows, segments, cursor }) {
     drivers.forEach((panel, i) => {
       const point = panel.points[index];
       const line = el('div', point.flagged ? 'is-outside' : '');
-      line.append(el('dt', '', panel.title));
+      line.append(el('dt', '', evidenceTitle(panel)));
       const value = el('dd');
       value.append(el('strong', '', formatValue(panel, point.event)), ` band ${formatBand(panel, point)}`);
       line.append(value);
@@ -162,7 +162,7 @@ export function dataTable(host, panels) {
   const table = el('table', 'data-table');
   const head = el('tr');
   head.append(el('th', '', 'km'));
-  panels.forEach((panel) => { const th = el('th', '', panel.title); th.scope = 'col'; head.append(th); });
+  panels.forEach((panel) => { const th = el('th', '', evidenceTitle(panel)); th.scope = 'col'; head.append(th); });
   const thead = el('thead');
   thead.append(head);
   const body = el('tbody');

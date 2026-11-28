@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import {
-  createStore, el, formatBand, formatKm, formatValue, ruleStrip, setChainageOffset,
+  createStore, el, evidenceTitle, formatBand, formatKm, formatValue, ruleStrip, setChainageOffset,
 } from './charts.js';
 import { CHAINAGE_OFFSET_M, RULE } from './croatia-data.js';
 import { dataTable, evidenceTabs } from './inspector.js';
@@ -49,7 +49,7 @@ function tabs(tracks) {
       label: 'Brightness',
       heading: 'Sentinel-1 radar brightness change',
       dates: 'Same dates as image tracking · ten controls',
-      text: 'VV and VH show how much the radar return changed around the railway. Brightness responds to surface disturbance, and also to moisture and vegetation. It gave context and did not enter the rule.',
+      text: 'VV and VH show how much the radar return changed around the railway. Brightness responds to surface disturbance, and also to moisture and vegetation. The original phase-only pilot used these readings as context. Track 124 VV brightness change later drove the highest-ranked section in the shared replay.',
       panels: [`Track ${a} VV`, `Track ${a} VH`, `Track ${b} VV`, `Track ${b} VH`],
     },
     {
@@ -215,7 +215,7 @@ function positionReadout(host, report, { rows, cursor }) {
       const point = panel.points[index];
       const coherence = report.panels.get(`Track ${panel.track} coherence`).points[index];
       const line = el('div', point.flagged ? 'is-outside' : '');
-      line.append(el('dt', '', panel.title));
+      line.append(el('dt', '', evidenceTitle(panel)));
       const value = el('dd');
       const missing = phaseState(point, coherence);
       if (missing) value.append(missing);
