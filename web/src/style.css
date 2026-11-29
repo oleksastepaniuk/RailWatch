@@ -788,7 +788,6 @@ div.place-card.is-monitor.is-active { border-color: var(--key); background: var(
 .tour-keys i.k-dash { border-top-style: dashed; border-top-color: var(--contour-2); }
 .tour-keys i.k-dot { border-top-style: dotted; border-top-color: var(--contour-3); }
 .tour-keys i.k-rail { border-top-color: var(--contour-rail); border-top-width: 1.5px; }
-.tour-more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 22px; }
 .swatch.is-stretch { width: 18px; background: rgb(var(--signal-rgb) / 0.22); }
 .swatch.is-quiet { background: var(--key-strong); }
 .pairs.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
