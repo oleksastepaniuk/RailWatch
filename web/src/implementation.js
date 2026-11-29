@@ -173,7 +173,7 @@ function mountSampling({ controls, stats, graphic }, { report, lengthM }) {
 }
 
 /** A select of panels with one chart that follows it. */
-function mountPanels(options, extras = () => []) {
+function mountPanels(options) {
   return ({ controls, stats, graphic, scene }, { panels, shared }) => {
     const select = choice(options.map(({ panel, label }) => [panel, label]));
     const host = el('div', 'impl-chart');
@@ -192,7 +192,7 @@ function mountPanels(options, extras = () => []) {
       dispose = panelChart(host, { ...panel, title: option.label }, { ...shared, ...quiet(), height: 220 });
     };
     select.addEventListener('change', update);
-    controls.append(field('Measurement', select), ...extras());
+    controls.append(field('Measurement', select));
     graphic.append(host);
     update();
     return () => dispose();
@@ -220,7 +220,7 @@ const mountBrightness = mountPanels([
   { panel: 'Track 21 VV', label: 'Radar brightness change (VV) · Track 21', scene: RTC_21 },
   { panel: 'Track 14 VH', label: 'Radar brightness change (VH) · Track 14', scene: RTC_14 },
   { panel: 'Track 14 VV', label: 'Radar brightness change (VV) · Track 14', scene: RTC_14 },
-], () => [el('p', 'impl-equation', 'median | 10 × log₁₀ (after ÷ before) |')]);
+]);
 
 function mountCoherence({ controls, stats, graphic, scene }, { panels, shared }) {
   const select = choice([['Track 21 coherence', 'Track 21, descending'], ['Track 14 coherence', 'Track 14, ascending']]);

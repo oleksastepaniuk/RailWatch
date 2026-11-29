@@ -472,7 +472,6 @@ td.is-outside { color: var(--strong); font-weight: 600; box-shadow: inset 3px 0 
 .impl-ends { display: flex; justify-content: space-between; font: 400 12px var(--mono); color: var(--dim); }
 select { min-height: 42px; padding: 8px 12px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: var(--r); font: inherit; }
 input[type="range"] { width: 100%; margin: 0; accent-color: var(--key-strong); }
-.impl-equation { padding: 10px 14px; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); font: 500 0.92rem var(--mono); }
 .impl-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 12px 18px; }
 .impl-stats div { padding-left: 12px; border-left: 3px solid var(--key-strong); }
 .impl-stats dt { font-size: 0.9rem; line-height: 1.35; color: var(--muted); }
